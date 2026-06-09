@@ -1,0 +1,4 @@
+employee_id,phone_number,date,check_in_time,check_out_time,status,overtime_hours,notes
+EMP0001,9876543210,01/02/2024,09:00,18:00,present,0,Regular shift
+,9876543211,01/02/2024,10:00,19:00,present,0,Supervisor shift
+EMP0001,,02/02/2024,,,leave,0,Sick leave
